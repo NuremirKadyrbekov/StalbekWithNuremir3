@@ -17,17 +17,7 @@ function App() {
 
   return (
     <>
-      <div>
-        <div style={{ gap: '10px', display: 'flex' }}>
-          <input value={newTask} onChange={(i) => { setNewTask(i.target.value) }} type="text" />
-          <button onClick={addTodo}>Add</button>
-        </div>
-        <ul>
-          {tasks.map((task)=>(
-            <li>{task}</li> 
-          ))}
-        </ul>
-      </div>
+      <h1>Stalbekk</h1>
     </>
   )
 }
